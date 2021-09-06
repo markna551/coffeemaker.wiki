@@ -16,3 +16,15 @@
 |T14|testCheckInventory()|Check ingredients in the coffee maker|The system returns the correct quantity of ingredients|pass|
 |T15|testCheckInventoryAfterAdd()|Check ingredients in the coffee maker after add ingredients|The system returns the correct quantity of ingredients after ingredients get more quantity|pass|
 |T16|testCheckInventoryAfterMakeCoffee()|Check ingredients in the coffee maker after making coffee|When brewing coffee, the ingredients should be reduced, but the coffee will return more |fail| 
+|T17|testAddNegativeChocolate()|Check Chocolate in the coffee maker after add with negative number|It cants add and throw Exception|pass|
+|T18|testAddNegativeCoffee()|Check Coffee in the coffee maker after adding with negative number|It cants add and throw Exception|pass|
+|T19|testAddNegativeMilk()|Check Milk in the coffee maker after adding with negative number|It cants add and throw Exception|pass|
+|T20|testAddStringChocolate()|Check Chocolate in the coffee maker after add with string |It cants add and throw Exception|pass|
+|T21|testAddStringCoffee()|Check Chocolate in the coffee maker after adding with string |It cants add and throw Exception|pass|
+|T22|testAddStringMilk()|Check Chocolate in the coffee maker after adding with string |It cants add and throw Exception|pass|
+|T23|testAddStringSugar()|Check Chocolate in the coffee maker after adding with string |It cants add and throw Exception|pass|
+|T24|testMakeNullCoffee()|Make coffee with null recipe|It cants make and give your money back without any change|pass|
+|T25|testMakeCoffeeOutOfInventory()|Make coffee when coffee is out of stock|It cants make and give your money back without any change|pass|
+|T26|testMakeChocolateOutOfInventory()|Make coffee when coffee is out of stock|It cants make and give your money back without any change|pass|
+|T27|testMakeMilkOutOfInventory()|Make coffee when milk is out of stock|It cants make and give your money back without any change|pass|
+|T28|testMakeSugarOutOfInventory()|Make coffee when sugar is out of stock|It cants make and give your money back without any change|pass|
