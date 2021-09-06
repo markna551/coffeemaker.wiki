@@ -4,8 +4,8 @@
 | 2 |Delete a Recipe|T08, T09|T08 fail, T09 pass|
 | 3 |Edit a Recipe|T10, T11|T10 fail, T11 pass|
 | 4 |Add Inventory|T01, T02, T03|T01 pass, T02 pass, T03 fail|
-| 5 |Check Inventory|T14, T15|T14 pass, T15 pass|
-| 6 |Purchased Beverage|T16|T16 fail|
+| 5 |Check Inventory|T14, T15, T16, T17, T18, T19, T20, T21, T22, T23, T24|T14 pass, T15 pass, T17 pass, T18 pass, T19 pass, T20 pass, T21 pass, T22 pass, T23 pass|
+| 6 |Purchased Beverage|T16, T24, T25, T26, T27, T28|T16 fail, T24 pass, T25 pass, T26 pass, T27 pass, T28 pass|
 
 # Description
 ###  1. Add a Recipe 
